@@ -1,0 +1,13 @@
+{
+  "sovellus": "Rakennus- ja kiinteistöalan AT/EAT",
+  "paketoitu": "2026-12-07",
+  "lahde": "https://github.com/rokka7854-commits/RakAT-EAT",
+  "commit": "617b68a2dbe151bba479b2513a67a5f7350f3e52",
+  "commit_aika": "2026-12-03T08:16:54+02:00",
+  "julkaisutapa": "GitHub Pages",
+  "pages_kansio": "/ (root)",
+  "muutokset": [
+    "Julkaisuhakemistoon sisältyy .nojekyll.",
+    "Lisätty tämä ASENNUS.txt ja LAHDEVERSIO.json; sovelluksen toiminnallisuutta ei muutettu."
+  ]
+}
